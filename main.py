@@ -18,6 +18,7 @@ MIN_CHARS = 1
 MAX_CHARS = 140
 
 
+# The gate: one sentence, 1-140 chars, no newlines.
 def validateEntry(entry: str) -> str | None:
     """Return an error message when the entry breaks the gate, else None."""
     if not MIN_CHARS <= len(entry) <= MAX_CHARS:
